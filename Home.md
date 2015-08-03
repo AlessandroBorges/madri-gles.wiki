@@ -18,8 +18,8 @@ To be able to run OpenGL-ES, it requires a SDK emulator like Adreno, PowerVR, Ma
 Sample of Lesson 01 from book "Learn Opengl ES" [book ](http://www.learnopengles.com/android-lesson-one-getting-started/)
 ![Example from book "Learn OpenGL-ES"  running on Windows 7](https://github.com/AlessandroBorges/madri-gles/blob/master/Emulator.jpg?raw=true)
 
-The heart of this emulator is [GLSurfaceView class](http://developer.android.com/reference/android/opengl/GLSurfaceView.html), ported alongside some dependent classes. As you may already know, this class  has it's own thread to run OpenGL-ES, as well the skeleton to run basic GLES applications.
- 
+The heart of this emulator is [GLSurfaceView class](http://developer.android.com/reference/android/opengl/GLSurfaceView.html), ported to JAVA SE environment  alongside some dependent classes. As you may already know, this class  has it's own thread to run OpenGL-ES, as well the skeleton to run basic GLES applications.
+The Bitmap class is already ported, but still is a beto development. 
 
 The following classes are already ported and fully operational:
 
@@ -37,6 +37,8 @@ Other classes already ported are the classes from [JSR 239 API](http://docs.orac
 * [javax.microedition.khronos.opengles.GL10Ext](http://developer.android.com/reference/javax/microedition/khronos/opengles/GL10Ext.html)
 * [javax.microedition.khronos.opengles.GL11](http://developer.android.com/reference/javax/microedition/khronos/opengles/GL11.html)
 
-Notes
+Notes:
+* This is a very early development. Binary distribution are planned but not ready to go, yet.
+* Some native GLES libs, also know as "SDK", like Google Angle, will be distributed in binary libs, but there are some pending licensing issues to distribute the other non-open sources SDK. But you can download and make then available for your application.
 
-See [Android OpenGL-ES Guide](http://developer.android.com/guide/topics/graphics/opengl.html)
+For general view of Android's OpenGL API, see [Android OpenGL-ES Guide](http://developer.android.com/guide/topics/graphics/opengl.html)
