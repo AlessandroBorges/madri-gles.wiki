@@ -1,8 +1,19 @@
 Welcome to the madri-gles wiki!
 
-This is about PC emulation for Android's OpenGL-ES API, i.e., the android.opengl API [android.opengl.*](http://developer.android.com/reference/android/opengl/package-summary.html) in a PC environment.
+(Version Beta !)
 
-That means you can run and in depth debug your running OpenGL-ES Android application your Eclipse IDE, without VMBox, Genymotion or other full OS emulator !
+This is about PC emulation of Android's OpenGL-ES API, i.e., the run [android.opengl.* API](http://developer.android.com/reference/android/opengl/package-summary.html) right in your PC environment.
+
+That means you can run and in depth debug your running OpenGL-ES Android application directly in your Eclipse IDE, without VMBox, Genymotion or other full OS emulator !
+
+To be able to run OpenGL-ES, it requires a SDK emulator like Adreno, PowerVR, Mali or Google's ANGLE. These SDK gives the **libEGL.dll, libGLESv2.dll***, and, sometimes, the native library for OpenGL-ES 1.x **libGLES_CM.dll**.
+
+* Imagination PowerVR SDK  [Link](http://community.imgtec.com/developers/powervr/graphics-sdk/)
+* Qualcomms Adreno SDK [Link](https://developer.qualcomm.com/software/adreno-gpu-sdk/tools)
+* ARM Mali SDK [Link](http://malideveloper.arm.com/resources/sdks/mali-opengl-es-sdk-for-android/)
+* Google ANGLE [Link](https://github.com/google/angle)
+
+
 
 Sample of Lesson 01 from book "Learn Opengl ES" [book ](http://www.learnopengles.com/android-lesson-one-getting-started/)
 ![Example from book "Learn OpenGL-ES"  running on Windows 7](https://github.com/AlessandroBorges/madri-gles/blob/master/Emulator.jpg?raw=true)
@@ -26,6 +37,6 @@ Other classes already ported are the classes from [JSR 239 API](http://docs.orac
 * [javax.microedition.khronos.opengles.GL10Ext](http://developer.android.com/reference/javax/microedition/khronos/opengles/GL10Ext.html)
 * [javax.microedition.khronos.opengles.GL11](http://developer.android.com/reference/javax/microedition/khronos/opengles/GL11.html)
 
-
+Notes
 
 See [Android OpenGL-ES Guide](http://developer.android.com/guide/topics/graphics/opengl.html)
