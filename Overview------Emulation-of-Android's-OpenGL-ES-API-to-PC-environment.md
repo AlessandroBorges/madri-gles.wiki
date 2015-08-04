@@ -19,7 +19,7 @@ Sample of Lesson 01 from book "Learn Opengl ES" [book ](http://www.learnopengles
 ![Example from book "Learn OpenGL-ES"  running on Windows 7](https://github.com/AlessandroBorges/madri-gles/blob/master/Emulator.jpg?raw=true)
 
 The heart of this emulator is [GLSurfaceView class](http://developer.android.com/reference/android/opengl/GLSurfaceView.html), ported to JAVA SE environment  alongside some dependent classes. As you may already know, this class  has it's own thread to run OpenGL-ES, as well the skeleton to run basic GLES applications.
-The Bitmap class is already ported, but still is a beto development. 
+The Bitmap class is already ported, but still is a beta development. 
 
 The following classes are already ported and fully operational:
 
