@@ -1,12 +1,12 @@
 Welcome to the madri-gles wiki!
 
-(Version Beta !)
+(Beta version!)
 
-This is about PC emulation of Android's OpenGL-ES API, i.e., the run [android.opengl.* API](http://developer.android.com/reference/android/opengl/package-summary.html) right in your PC environment.
+This project is about PC emulation of Android's OpenGL-ES API, i.e., able to run [android.opengl.* API](http://developer.android.com/reference/android/opengl/package-summary.html) right in your PC environment.
 
-That means you can run and in depth debug your running OpenGL-ES Android application directly in your Eclipse IDE, without VMBox, Genymotion or other full OS emulator !
+That means you can run and debug your OpenGL-ES Android application directly in your Eclipse IDE, without VMBox, Genymotion or other full OS emulator !
 
-To be able to run OpenGL-ES, it requires a SDK emulator like Adreno, PowerVR, Mali or Google's ANGLE. These SDK gives the **libEGL.dll, libGLESv2.dll***, and, sometimes, the native library for OpenGL-ES 1.x **libGLES_CM.dll**.
+This project requires a GPU SDK emulator like Adreno, PowerVR, Mali or Google's ANGLE. These SDKs comes with required **libEGL.dll, libGLESv2.dll*** for GL-ES 2.0 & 3.0, and, sometimes, also native lib for OpenGL-ES 1.x **libGLES_CM.dll**.
 
 * Imagination PowerVR SDK  [Link](http://community.imgtec.com/developers/powervr/graphics-sdk/)
 * Qualcomms Adreno SDK [Link](https://developer.qualcomm.com/software/adreno-gpu-sdk/tools)
